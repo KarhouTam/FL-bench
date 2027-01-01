@@ -56,6 +56,9 @@ FL-bench welcomes PR on everything that can make this project better.
 - ***FedFed*** -- [FedFed: Feature Distillation against Data Heterogeneity in Federated Learning](http://arxiv.org/abs/2310.05077) (NeurIPS'23)
 - ***DTFL*** -- [Speed Up Federated Learning in Heterogeneous Environments: A Dynamic Tiering Approach](https://doi.org/10.1109/JIOT.2024.3468511) (IEEE IoT-J'24)
 - ***FedPAQ*** -- [FedPAQ: A Communication-Efficient Federated Learning Method with Periodic Averaging and Quantization](https://proceedings.mlr.press/v108/reisizadeh20a.html) (AISTATS'20)
+- ***PMA*** -- [Partial Model Averaging in Federated Learning: Performance Guarantees and Benefits](https://arxiv.org/abs/2201.03789) (ArXiv'22)
+- ***FedLAMA*** -- [Layer-Wise Adaptive Model Aggregation for Scalable Federated Learning](https://arxiv.org/abs/2110.10302) (AAAI'23)
+- ***FedALPA*** -- [FedALPA: Federated Learning via Adaptive Layer-Wise Partial Aggregation](https://doi.org/10.1016/j.ins.2026.124149) (Information Sciences'27)
 
 
 <!-- </details> -->

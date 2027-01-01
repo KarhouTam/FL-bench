@@ -147,3 +147,16 @@ pfedsim:
 fedpaq:
   num_bits: 4
   stochastic: 0
+pma:
+  tau: 11
+  local_steps: 1
+  round_events: 110
+  round_end_sync: 1
+fedlama:
+  phi: 4
+  local_steps: 10
+  schedule_after: 6
+fedalpa:
+  phi: 4
+  local_steps: 10
+  schedule_after: 6
